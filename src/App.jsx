@@ -61,7 +61,7 @@ function App() {
       description: 'A modern, minimalist portfolio website inspired by Brittany Chiang\'s design. Features a two-column layout with a fixed sidebar, smooth scroll-based navigation highlighting, spotlight cursor effect, and fully responsive design. Built with performance and clean aesthetics in mind.',
       tech: ['React', 'Vite', 'CSS3', 'Intersection Observer'],
       image: '🌐',
-      url: 'https://example.com',
+      url: 'https://portfolio-new-omega-two.vercel.app/',
     },
     {
       title: 'Finance Dashboard V1',
